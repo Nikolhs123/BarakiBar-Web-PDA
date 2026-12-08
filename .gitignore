@@ -1,0 +1,32 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+publish/
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.rsuser
+*.userprefs
+
+# OS / Office
+.DS_Store
+Thumbs.db
+~$*
+
+# Runtime output written by the app
+Bar.WebApi/History/
+
+# Local secrets (override the demo admin password here or with environment variables)
+appsettings.Local.json
+*.env
+
+# SQLite side files (WAL / shared memory)
+*.db-shm
+*.db-wal
+*.db-journal
